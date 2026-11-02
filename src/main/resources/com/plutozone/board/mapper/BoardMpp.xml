@@ -18,5 +18,5 @@
 			(MBR_NM, CONTENT, FILE_SAVE, DT_REG)
 		VALUES
 			(#{mbr_nm}, #{content}, #{file_save}, NOW())
-    </insert>
+	</insert>
 </mapper>
