@@ -11,9 +11,9 @@
 			TB_BRD
 		ORDER BY
 			SEQ_BRD DESC
-    </select>
+	</select>
 
-    <insert id="insert" parameterType="com.plutozone.board.dto.BoardDto">
+	<insert id="insert" parameterType="com.plutozone.board.dto.BoardDto">
 		INSERT INTO TB_BRD
 			(MBR_NM, CONTENT, FILE_SAVE, DT_REG)
 		VALUES
